@@ -5,17 +5,7 @@ Reporting Period: Week 3 of 12
 Project Type: Simulated Portfolio Project
 
 1. Executive KPI Summary
-
-KPI	Current Value	Target	Status
-Overall Milestone Completion	22% 100% by Week 12	On Track
-Infrastructure Readiness	75%	100% by Week 3	Attention
-Requirements Approval	100%	100% by Week 4	On Track
-Open High-Priority Issues	1	0	Attention
-Budget Utilization	25%	Within $150,000	On Track
-Risk Review Completion	100%	100% weekly	On Track
-
-All figures are illustrative and represent a simulated Week 3 snapshot.
-
+01-PMO-Governance-Dashboard/KPI-Dashboard.md
 2. Project Performance Indicators
 
 Schedule Performance
