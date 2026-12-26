@@ -7,7 +7,7 @@ Project Type: Simulated Portfolio Project
 1. Executive KPI Summary
 
 KPI	Current Value	Target	Status
-Overall Milestone Completion	33%	100% by Week 12	On Track
+Overall Milestone Completion	22% 100% by Week 12	On Track
 Infrastructure Readiness	75%	100% by Week 3	Attention
 Requirements Approval	100%	100% by Week 4	On Track
 Open High-Priority Issues	1	0	Attention
